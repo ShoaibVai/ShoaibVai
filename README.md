@@ -5,15 +5,15 @@
 
 <!-- Animated Typing Tagline -->
 <p align="center">
-  <a href="https://shoaibibnaomar.vercel.app/">
+  <a href="https://shoaibibnaomar.netlify.app/">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=760&height=42&lines=Building+AI+Agents%2C+Workflows+%26+Full-Stack+SaaS;React+%E2%80%A2+TypeScript+%E2%80%A2+Laravel+%E2%80%A2+Python+%E2%80%A2+Unity+XR;Turning+Complex+Operations+into+Automated+Systems;Playable+Games+%26+Interactive+Software+Demos" alt="Typing SVG" />
   </a>
 </p>
 
 <!-- Quick Links & Profile Views -->
 <p align="center">
-  <a href="https://shoaibibnaomar.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-shoaibibnaomar.netlify.app-5d34af?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  <a href="https://shoaibibnaomar.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-shoaibibnaomar.netlify.app-5d34af?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/shoaibibnaomar/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Shoaib%20Ibna%20Omar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
