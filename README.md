@@ -1,181 +1,178 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
-  
-  # 💫 Shoaib Ibna Omar
-  
-  ### *AI Automation Engineer | Workflow Orchestrator | AI Agent Builder*
-  
-  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=57F287&width=435&lines=Automating+everything;Building+AI+agents;Orchestrating+workflows;Scaling+business+processes)](https://git.io/typing-svg)
-</div>
+<!-- Animated Hero Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:5d34af,100:0ea5e9&height=210&section=header&text=Shoaib%20Ibna%20Omar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20AI%20Automation%20Engineer%20%E2%80%A2%20XR%20%26%20Game%20Builder&descSize=18&descAlignY=62&animation=fadeIn" alt="Shoaib Ibna Omar Banner" width="100%" />
+</p>
 
----
+<!-- Animated Typing Tagline -->
+<p align="center">
+  <a href="https://shoaibibnaomar.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=760&height=42&lines=Building+AI+Agents%2C+Workflows+%26+Full-Stack+SaaS;React+%E2%80%A2+TypeScript+%E2%80%A2+Laravel+%E2%80%A2+Python+%E2%80%A2+Unity+XR;Turning+Complex+Operations+into+Automated+Systems;Playable+Games+%26+Interactive+Software+Demos" alt="Typing SVG" />
+  </a>
+</p>
 
-## 🌟 About Me
-
-<div align="center">
-  <img src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" width="150" align="right">
-  
-  🛠 **Currently working on:** Building an AI-powered workflow automation platform using LangChain, OpenAI, and n8n<br><br>
-  
-  🤝 **Looking to collaborate on:** AI automation projects, intelligent agents, RPA solutions, and no-code/low-code automation tools<br><br>
-  
-  🆘 **Looking for help with:** Scaling AI agents in production, multi-agent orchestration, and integrating LLMs with legacy systems<br><br>
-  
-  📚 **Currently learning:** Advanced LangGraph, AutoGen, CrewAI, and enterprise RPA with UiPath<br><br>
-  
-  ❓ **Ask me about:** AI automation workflows, prompt engineering, API integrations, and process optimization<br><br>
-  
-  🤓 **Fun fact:** I built an AI bot that automatically triages my GitHub issues and suggests fixes using GPT-4
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-  <a href="https://www.facebook.com/farabi.farabi.731" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white" alt="Facebook">
+<!-- Quick Links & Profile Views -->
+<p align="center">
+  <a href="https://shoaibibnaomar.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-shoaibibnaomar.vercel.app-5d34af?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/shoaibibnaomar/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-Shoaib%20Ibna%20Omar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:omar22205101393@diu.edu.bd" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  <a href="mailto:shoaibibnaomar@gmail.com">
+    <img src="https://img.shields.io/badge/Email-shoaibibnaomar%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-</div>
+  <img src="https://komarev.com/ghpvc/?username=ShoaibVai&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+</p>
 
 ---
 
-## 💻 Technical Expertise
+### 🧑‍💻 About Me
 
-### 🤖 AI & Automation Frameworks
-<div align="center">
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
-  <img src="https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="AutoGen">
-  <img src="https://img.shields.io/badge/CrewAI-FF6B6B?style=for-the-badge&logo=robot&logoColor=white" alt="CrewAI">
-  <img src="https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
-  <img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier">
-  <img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white" alt="Make">
-</div>
-
-### ⚙️ RPA & Process Automation
-<div align="center">
-  <img src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white" alt="UiPath">
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium">
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright">
-  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Airflow">
-  <img src="https://img.shields.io/badge/Prefect-070E10?style=for-the-badge&logo=prefect&logoColor=white" alt="Prefect">
-</div>
-
-### 🌐 Development & Integration
-<div align="center">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="NodeJS">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-</div>
-
-### 🧠 AI/ML & Data Processing
-<div align="center">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn">
-</div>
-
-### ☁️ Cloud & DevOps for Automation
-<div align="center">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="GCP">
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure">
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform">
-</div>
+```yaml
+name: Shoaib Ibna Omar
+role: Software Developer & Automation Workflow Engineer @ Endow Tech
+focus:
+  - AI Agent Orchestration, RAG Workspaces & LLM Integrations
+  - Full-Stack Web Apps (React 19, TypeScript, Hono, Laravel, Supabase)
+  - Unity 2D/3D Games, AR/VR (OpenXR, ARCore, Niantic Lightship)
+education: B.Sc. in Computer Science & Engineering (DIU)
+portfolio: https://shoaibibnaomar.vercel.app/
+```
 
 ---
 
-## 📊 GitHub Analytics
+### 🎮 Playable Games — Full Builds
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShoaibVai&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages"/>
-</div>
+> **Full, playable builds** deployed on Vercel and built with Web/TypeScript, Python, and Unity.
 
-<div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=ShoaibVai&theme=dark&hide_border=false" alt="GitHub Streak"/>
-</div>
-
----
-
-## 🏆 Achievements
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ShoaibVai&theme=radical&no-frame=false&no-bg=false&margin-w=4" alt="GitHub Trophies"/>
-</div>
+| Game | Stack | Description | Play / Code |
+| :--- | :--- | :--- | :---: |
+| **🍜 Dowi! — Korean Food Arcade** | Web · Arcade · Leaderboard | Catch Korean dishes and dodge beer cans & instant-KO soju bottles with keyboard, gamepad, or touch controls | [**Play Live**](https://dowi-phi.vercel.app/) |
+| **🏏 Cricket Arena / CrickeTgame** | Web · Python CLI | Hand-cricket with toss, bat/bowl choice, overs, wickets, and target chases | [**Play Live**](https://cricket-arena-five.vercel.app/) · [Source](https://github.com/ShoaibVai/CrickeTgame) |
+| **✊ RPS Arena / RkPprScisor** | Web · Python CLI | Multi-round Rock-Paper-Scissors arena with live score tracking | [**Play Live**](https://rps-arena-theta-green.vercel.app/) · [Source](https://github.com/ShoaibVai/RkPprScisor) |
+| **🎡 Spin to Win** | TypeScript · Vercel | Interactive spin-the-wheel FIFA 2026 jersey giveaway experience | [**Play Live**](https://lottery-eosin-nu.vercel.app/) |
+| **🎯 CannonFever** | Unity · C# · 2D Physics | Physics-driven 2D arcade cannon game with progressive levels | [Source](https://github.com/ShoaibVai/CannonFever) |
+| **🚀 RocketDash** | Unity · C# · 2D Arcade | Fast-paced 2D thruster & obstacle-dodging arcade game | [Source](https://github.com/ShoaibVai/RocketDash) |
 
 ---
 
-## 📝 Featured Projects
+### ⚡ Management Software & AI Platforms — Feature Demos
 
-<div align="center">
-  
-  ### [AI-Workflow-Orchestrator](https://github.com/ShoaibVai/AI-Workflow-Orchestrator)
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI">
-  <img src="https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
-  
-  *An intelligent automation platform that chains AI agents to handle complex business workflows — from email triage to data enrichment and report generation.*
-  
-  ---
-  
-  ### [Smart-RPA-Bot](https://github.com/ShoaibVai/Smart-RPA-Bot)
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright">
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-  
-  *A self-healing RPA bot that uses LLMs to understand UI changes and automatically adapt its automation scripts without manual intervention.*
-  
-  ---
-  
-  ### [AutoML-Pipeline](https://github.com/ShoaibVai/AutoML-Pipeline)
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Airflow">
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  
-  *An end-to-end automated machine learning pipeline that ingests raw data, performs feature engineering, trains models, and deploys them — all with zero human touch.*
-  
-</div>
+> **Demo Notice:** The web deployments below are **interactive demos only**—they reflect the UI, modules, and core workflows of the original production software.
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Platform</th>
+      <th align="left">Domain</th>
+      <th align="left">Modules &amp; Highlights</th>
+      <th align="center">Links</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>GrowDev</strong></td>
+      <td>Project Management</td>
+      <td>Kanban boards, sprint tracking, role-based collaboration, and OpenRouter AI SRS-to-task automation (Laravel / MySQL)</td>
+      <td align="center"><a href="https://growdev.vercel.app/">Live Demo</a> · <a href="https://github.com/ShoaibVai/GrowDev">Source</a></td>
+    </tr>
+    <tr>
+      <td><strong>EndowFill</strong></td>
+      <td>PDF Automation</td>
+      <td>Drag-and-drop PDF template designer, live previews, and bulk spreadsheet-to-PDF generation (React 19 / TypeScript / Supabase)</td>
+      <td align="center"><a href="https://endowfill.vercel.app/">Live Demo</a> · <a href="https://github.com/ShoaibVai/EndowFill">Source</a></td>
+    </tr>
+    <tr>
+      <td><strong>endowGPT</strong></td>
+      <td>AI Workspace</td>
+      <td>Self-hosted LibreChat-based AI workspace with Canvas/Files views, RAG/pgvector, Ollama, and SearXNG citations</td>
+      <td align="center"><a href="https://endowgpt.vercel.app/">Live Demo</a> · <a href="https://github.com/ShoaibVai/endowgpt">Source</a></td>
+    </tr>
+    <tr>
+      <td><strong>Endow Connect</strong></td>
+      <td>Admissions CRM</td>
+      <td>Multi-role study-abroad CRM tracking student pipelines, intake capacities, approvals, and admin notices</td>
+      <td align="center"><a href="https://endow-connect.vercel.app/">Live Demo</a></td>
+    </tr>
+    <tr>
+      <td><strong>Endow Global</strong></td>
+      <td>EdTech Platform</td>
+      <td>International admissions &amp; counseling portal covering 240+ programs across South Korea and Australia</td>
+      <td align="center"><a href="https://endow-global.vercel.app/">Live Demo</a></td>
+    </tr>
+    <tr>
+      <td><strong>Endow Travel</strong></td>
+      <td>Travel &amp; Stays</td>
+      <td>Curated South Korea stays and private experiences booking showcase across Seoul, Busan, Jeju, and Gyeongju</td>
+      <td align="center"><a href="https://endow-travel.vercel.app/">Live Demo</a></td>
+    </tr>
+    <tr>
+      <td><strong>DIU Care AI</strong></td>
+      <td>AI Assistant</td>
+      <td>University admission assistant backed by a local knowledge base for programs, tuition waivers, and campus info</td>
+      <td align="center"><a href="https://diu-care-ai.vercel.app/">Live Demo</a></td>
+    </tr>
+    <tr>
+      <td><strong>OmniAIApp</strong></td>
+      <td>AI SaaS</td>
+      <td>Modular AI app architecture, unified API integrations, feature suite, and pricing showcase</td>
+      <td align="center"><a href="https://omni-ai-landing-page-tau.vercel.app/">Live Demo</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
-## ✍️ Developer Wisdom
+### 🥽 XR, Systems & Open-Source Engineering
 
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote">
-</div>
-
----
-
-## 🔝 Top Contributions
-
-<div align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=ShoaibVai&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top Contributed Repos">
-</div>
+- **[rms-platform](https://github.com/ShoaibVai/rms-platform)** — Voice-first Restaurant Management System (TypeScript monorepo: Hono API, Drizzle ORM, voice gateway, PWAs)
+- **[AR_RPG_Multiplayer](https://github.com/ShoaibVai/AR_RPG_Multiplayer)** — Multiplayer AR RPG with Unity, ARCore, Firebase & Niantic Lightship
+- **[AR_outdoor_Navi](https://github.com/ShoaibVai/AR_outdoor_Navi)** — GPS-based AR outdoor navigation using ARLocation & DOTween
+- **[work360](https://github.com/ShoaibVai/work360)** — Collaborative Multiplayer XR workspace with Netcode for GameObjects, Vivox voice & OpenXR
+- **[CustomerCareAI](https://github.com/ShoaibVai/CustomerCareAI)** — Local LLM NPC/Customer Care chatbot integrated with LM Studio & Flask
+- **[BatchFTP](https://github.com/ShoaibVai/BatchFTP)** — PyQt5 GUI concurrent HTTP/FTP batch downloader with themes & pause/resume
+- **[Examiz](https://github.com/ShoaibVai/Examiz)** — Java & MySQL exam management desktop system
 
 ---
 
-<div align="center">
-  <img src="https://visitcount.itsvg.in/api?id=ShoaibVai&icon=0&color=0" alt="Profile visits">
-  
-  ---
-  
-  <i>Last updated on: 01/01/2026</i>
-</div>
+### 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/OpenAI_%26_LLMs-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/n8n_Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ShoaibVai&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=a855f7&text_color=e2e8f0" alt="Shoaib's GitHub Stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShoaibVai&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ShoaibVai&theme=tokyonight&hide_border=true&background=0f172a&ring=a855f7&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShoaibVai&theme=tokyo-night&bg_color=0f172a&color=38bdf8&line=a855f7&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" width="95%" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:5d34af,100:0f172a&height=110&section=footer" alt="Footer Banner" width="100%" />
+</p>
