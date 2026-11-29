@@ -36,7 +36,7 @@ focus:
   - Full-Stack Web Apps (React 19, TypeScript, Hono, Laravel, Supabase)
   - Unity 2D/3D Games, AR/VR (OpenXR, ARCore, Niantic Lightship)
 education: B.Sc. in Computer Science & Engineering (DIU)
-portfolio: https://shoaibibnaomar.vercel.app/
+portfolio: https://shoaibibnaomar.netlify.app/
 ```
 
 ---
