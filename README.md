@@ -1,6 +1,6 @@
 <!-- Animated Hero Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:5d34af,100:0ea5e9&height=210&section=header&text=Shoaib%20Ibna%20Omar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20AI%20Automation%20Engineer%20%E2%80%A2%20XR%20%26%20Game%20Builder&descSize=18&descAlignY=62&animation=fadeIn" alt="Shoaib Ibna Omar Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:5d34af,100:0f172a&height=200&section=header&text=Shoaib%20Ibna%20Omar&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20-%20AI%20Automation%20-%20XR%20Builder&descSize=18&descAlignY=60" alt="Shoaib Ibna Omar Banner" width="100%" />
 </p>
 
 <!-- Animated Typing Tagline -->
@@ -167,10 +167,6 @@ portfolio: https://shoaibibnaomar.vercel.app/
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ShoaibVai&theme=tokyonight&hide_border=true&background=0f172a&ring=a855f7&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShoaibVai&theme=tokyo-night&bg_color=0f172a&color=38bdf8&line=a855f7&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" width="95%" />
 </p>
 
 <p align="center">
