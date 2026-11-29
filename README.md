@@ -13,7 +13,7 @@
 <!-- Quick Links & Profile Views -->
 <p align="center">
   <a href="https://shoaibibnaomar.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-shoaibibnaomar.vercel.app-5d34af?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-shoaibibnaomar.netlify.app-5d34af?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/shoaibibnaomar/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Shoaib%20Ibna%20Omar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
